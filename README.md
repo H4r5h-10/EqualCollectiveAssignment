@@ -26,7 +26,7 @@ cd frontend
 npm install
 npm run dev
 ```
- - Create an env file with the variable VITE_BACKEND_URL, defaulting it to "http://localhost:4000"
+Create an .env file, in the root of the frontend folder, with the variable VITE_BACKEND_URL, defaulting it to "http://localhost:4000"
 
 ---
 
